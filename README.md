@@ -3,6 +3,7 @@
 BIS 698 · Group 4 · Jack’s Auto Repair, Mount Pleasant, Michigan
 
 Python + Streamlit front end, **MySQL** database.
+![Motor Mate ERD](Motor_Mate_ERD.png)
 
 ## 1. Set up MySQL (once)
 
