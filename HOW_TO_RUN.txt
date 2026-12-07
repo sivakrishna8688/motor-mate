@@ -1,0 +1,22 @@
+MOTOR MATE - Jack's Auto Repair
+===============================
+
+No Python or other software is needed.
+
+1. Unzip Motor_Mate_Windows.zip anywhere (for example to the Desktop).
+   Keep all the files together in the "Motor Mate" folder.
+2. Open the folder and double-click "Motor Mate.exe".
+   - If Windows shows "Windows protected your PC", click "More info", then "Run anyway".
+     (The program is not code-signed, so Windows asks once.)
+   - If the Windows Firewall asks, click "Allow". The app only listens on this computer.
+3. A black window opens and your browser opens Motor Mate at http://localhost:8501
+   (the first start can take 20-30 seconds). If the browser does not open, type that address yourself.
+4. Keep the black window open while you use Motor Mate. Close it to stop the app.
+
+Sign in: customer alexjohnson / motormate1, shop owner admin / garage123.
+
+DATABASE
+The app uses the MySQL server set in config.py (in this folder). The class server
+is reachable only from networks it allows (for example campus Wi-Fi or the VPN).
+If the app says it can't reach the database, connect to that network and refresh the page.
+To use another server, open config.py with Notepad, change the MYSQL settings, save, and restart the app.

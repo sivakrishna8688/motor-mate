@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+config_local.py
+*.sql.bak
+server_backup*.sql
+Demo_Logins.txt
+dist/
+build/
+.DS_Store
